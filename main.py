@@ -1,6 +1,5 @@
-def main():
-    print("Hello from llm-code!")
+import os
+from dotenv import load_dotenv, find_dotenv
 
-
-if __name__ == "__main__":
-    main()
+load_dotenv(find_dotenv())
+api_key = os.environ.get("GEMINI_API_KEY")
