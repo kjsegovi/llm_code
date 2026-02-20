@@ -9,3 +9,8 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+# Dev environments
+.vscode
+.zed
+.idea
