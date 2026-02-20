@@ -32,11 +32,11 @@ schema_get_file_content = types.FunctionDeclaration(
     parameters=types.Schema(
         type=types.Type.OBJECT,
         properties={
-          "target_path": types.Schema(
+          "file_path": types.Schema(
               type=types.Type.STRING,
               description="target path to read content from the file. This is just the name of the file",
           ),
         },
-        required=["target_path"],
+        required=["file_path"],
     ),
 )

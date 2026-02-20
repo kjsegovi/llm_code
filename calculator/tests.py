@@ -28,7 +28,16 @@ class TestCalculator(unittest.TestCase):
         result = self.calculator.evaluate("3 * 4 + 5")
         self.assertEqual(result, 17)
 
+    def test_precedence(self):
+        result = self.calculator.evaluate("3 + 7 * 2")
+        self.assertEqual(result, 17)
+
     def test_complex_expression(self):
+        # 2 * 3 - 8 / 2 + 5
+        # Precedence:
+        # (2 * 3) - (8 / 2) + 5
+        # 6 - 4 + 5
+        # 2 + 5 = 7
         result = self.calculator.evaluate("2 * 3 - 8 / 2 + 5")
         self.assertEqual(result, 7)
 
